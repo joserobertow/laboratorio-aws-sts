@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Arial, sans-serif">
   <rect width="1200" height="630" fill="#ffffff"/>
-  <text x="600" y="48" text-anchor="middle" font-size="30" font-weight="700" fill="#1f2937">Arquitetura — AWS STS AssumeRole (diagrama original)</text>
-  <text x="600" y="76" text-anchor="middle" font-size="16" fill="#6b7280">Fluxo educacional de credenciais temporárias</text>
+  <text x="600" y="48" text-anchor="middle" font-size="30" font-weight="700" fill="#111827">Arquitetura — AWS STS AssumeRole</text>
+  <text x="600" y="76" text-anchor="middle" font-size="16" fill="#4b5563">Diagrama original: como credenciais temporárias são geradas e usadas</text>
 
   <defs>
     <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
@@ -36,7 +36,7 @@
   <text x="775" y="270" text-anchor="middle" font-size="15" fill="#374151">SecretAccessKey</text>
   <text x="775" y="295" text-anchor="middle" font-size="15" fill="#374151">SessionToken</text>
   <text x="775" y="322" text-anchor="middle" font-size="15" fill="#374151">Expiration / Duration</text>
-  <text x="775" y="350" text-anchor="middle" font-size="13" fill="#6b7280">⚠ sensíveis e temporárias</text>
+  <text x="775" y="350" text-anchor="middle" font-size="13" fill="#6b7280">⚠ Não publicar/commitar</text>
 
   <!-- CLI -->
   <rect x="960" y="225" width="200" height="120" rx="14" fill="#f3f4f6" stroke="#4b5563" stroke-width="2"/>

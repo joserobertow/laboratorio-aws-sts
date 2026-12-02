@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="Arial, sans-serif">
   <rect width="1200" height="760" fill="#ffffff"/>
-  <text x="600" y="48" text-anchor="middle" font-size="30" font-weight="700" fill="#1f2937">Ciclo de Credenciais Temporárias — AWS STS</text>
-  <text x="600" y="76" text-anchor="middle" font-size="16" fill="#6b7280">Diagrama original do fluxo de aprendizado</text>
+  <text x="600" y="48" text-anchor="middle" font-size="30" font-weight="700" fill="#111827">Ciclo de Credenciais Temporárias — AWS STS</text>
+  <text x="600" y="76" text-anchor="middle" font-size="16" fill="#4b5563">Diagrama original do fluxo de aprendizado e limpeza</text>
 
   <defs>
     <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#4b5563"/></marker>

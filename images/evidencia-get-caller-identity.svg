@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" font-family="Arial, sans-serif">
-  <rect width="1100" height="420" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="440" viewBox="0 0 1100 440" font-family="Arial, sans-serif">
+  <rect width="1100" height="440" fill="#ffffff"/>
   <text x="550" y="46" text-anchor="middle" font-size="30" font-weight="700" fill="#111827">Evidência — aws sts get-caller-identity</text>
   <text x="550" y="74" text-anchor="middle" font-size="16" fill="#4b5563">Diagrama original: o que verificar na evidência principal do laboratório</text>
 
@@ -17,5 +17,5 @@
   <circle cx="640" cy="222" r="6" fill="#16a34a"/><text x="660" y="227" font-size="15" fill="#374151">Session name aparece ao final (ex.: AcessoTemporario)</text>
   <circle cx="640" cy="254" r="6" fill="#f59e0b"/><text x="660" y="259" font-size="15" fill="#374151">Antes de assumir a role, Arn pode ser user/...</text>
   <circle cx="640" cy="286" r="6" fill="#dc2626"/><text x="660" y="291" font-size="15" fill="#374151">Ao publicar print, oculte Account/IDs sensíveis</text>
-  <text x="630" y="324" font-size="13" fill="#6b7280">Exemplo ilustrativo — não use credenciais reais.</text>
+  <text x="630" y="324" font-size="13" fill="#6b7280">Exemplo ilustrativo — não use credenciais reais.</text><text x="630" y="346" font-size="13" fill="#6b7280">Dica: oculte Account ID, ARNs completos e tokens antes de publicar.</text>
 </svg>

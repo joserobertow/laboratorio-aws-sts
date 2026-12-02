@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="Arial, sans-serif">
+  <rect width="1200" height="760" fill="#ffffff"/>
+  <text x="600" y="48" text-anchor="middle" font-size="30" font-weight="700" fill="#1f2937">Ciclo de Credenciais Temporárias — AWS STS</text>
+  <text x="600" y="76" text-anchor="middle" font-size="16" fill="#6b7280">Diagrama original do fluxo de aprendizado</text>
+
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#4b5563"/></marker>
+  </defs>
+
+  <!-- boxes -->
+  <g font-size="16" fill="#374151">
+    <rect x="430" y="110" width="340" height="72" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="600" y="140" text-anchor="middle" font-weight="700" fill="#1d4ed8">1. Criar IAM Role</text>
+    <text x="600" y="162" text-anchor="middle" font-size="14">Trust policy + AmazonS3FullAccess</text>
+
+    <line x1="600" y1="182" x2="600" y2="210" stroke="#4b5563" stroke-width="2.5" marker-end="url(#a)"/>
+
+    <rect x="430" y="210" width="340" height="72" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+    <text x="600" y="240" text-anchor="middle" font-weight="700" fill="#6d28d9">2. Assumir a Role</text>
+    <text x="600" y="262" text-anchor="middle" font-size="14">Console (Switch Role) ou CLI/STS</text>
+
+    <line x1="600" y1="282" x2="600" y2="310" stroke="#4b5563" stroke-width="2.5" marker-end="url(#a)"/>
+
+    <rect x="430" y="310" width="340" height="72" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+    <text x="600" y="340" text-anchor="middle" font-weight="700" fill="#c2410c">3. STS gera credenciais</text>
+    <text x="600" y="362" text-anchor="middle" font-size="14">AccessKey, SecretKey, SessionToken</text>
+
+    <line x1="600" y1="382" x2="600" y2="410" stroke="#4b5563" stroke-width="2.5" marker-end="url(#a)"/>
+
+    <rect x="430" y="410" width="340" height="72" rx="12" fill="#f3f4f6" stroke="#4b5563" stroke-width="2"/>
+    <text x="600" y="440" text-anchor="middle" font-weight="700" fill="#374151">4. Configurar AWS CLI</text>
+    <text x="600" y="462" text-anchor="middle" font-size="14">aws configure + aws_session_token</text>
+
+    <line x1="600" y1="482" x2="600" y2="510" stroke="#4b5563" stroke-width="2.5" marker-end="url(#a)"/>
+
+    <rect x="360" y="510" width="480" height="92" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+    <text x="600" y="540" text-anchor="middle" font-weight="700" fill="#047857">5. Testar acessos</text>
+    <text x="600" y="564" text-anchor="middle" font-size="14">S3: aws s3 ls ✓ permitido</text>
+    <text x="600" y="586" text-anchor="middle" font-size="14">Lambda: aws lambda list-functions ✗ negado</text>
+
+    <line x1="600" y1="602" x2="600" y2="630" stroke="#4b5563" stroke-width="2.5" marker-end="url(#a)"/>
+
+    <rect x="430" y="630" width="340" height="72" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+    <text x="600" y="660" text-anchor="middle" font-weight="700" fill="#b91c1c">6. Expiração</text>
+    <text x="600" y="682" text-anchor="middle" font-size="14">Após --duration, credencial expira</text>
+  </g>
+
+  <!-- cleanup side -->
+  <rect x="870" y="510" width="270" height="92" rx="12" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+  <text x="1005" y="542" text-anchor="middle" font-size="17" font-weight="700" fill="#b45309">7. Limpeza</text>
+  <text x="1005" y="566" text-anchor="middle" font-size="14" fill="#374151">Restaurar credenciais</text>
+  <text x="1005" y="586" text-anchor="middle" font-size="14" fill="#374151">Excluir role/recursos</text>
+  <line x1="840" y1="556" x2="870" y2="556" stroke="#4b5563" stroke-width="2.5" marker-end="url(#a)"/>
+  <line x1="770" y1="666" x2="1005" y2="666" stroke="#4b5563" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="1005" y1="666" x2="1005" y2="602" stroke="#4b5563" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+</svg>

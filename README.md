@@ -27,7 +27,16 @@ Projeto de aprendizado prático realizado como **atividade da Escola da Nuvem**,
 
 ## Arquitetura (visão geral)
 
-```text
+Diagramas originais criados para este repositório (sem uso de material protegido de terceiros):
+
+![Arquitetura AWS STS AssumeRole](images/arquitetura-sts-assumerole.svg)
+
+![Ciclo de credenciais temporárias](images/ciclo-credenciais-temporarias.svg)
+
+<details>
+<summary>Versão textual (resumo)</summary>
+
+`	ext
 Usuário IAM (permissão para assumir role)
         │
         ├── Console AWS: Switch Role -> Role temporária -> acesso ao S3
@@ -48,8 +57,9 @@ Usuário IAM (permissão para assumir role)
                         ├── aws s3 ls          -> permitido
                         ├── aws lambda list-functions -> negado (sem permissão)
                         └── após expiração     -> credenciais expiradas
-```
+`
 
+</details>
 ## Pré-requisitos
 
 - Conta AWS para laboratório (evitar conta root).

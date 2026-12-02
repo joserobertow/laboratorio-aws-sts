@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" font-family="Arial, sans-serif">
+  <rect width="1100" height="420" fill="#ffffff"/>
+  <text x="550" y="46" text-anchor="middle" font-size="30" font-weight="700" fill="#111827">Evidência — aws sts get-caller-identity</text>
+  <text x="550" y="74" text-anchor="middle" font-size="16" fill="#4b5563">Diagrama original: o que verificar na evidência principal do laboratório</text>
+
+  <rect x="60" y="120" width="460" height="220" rx="14" fill="#111827"/>
+  <text x="90" y="160" font-size="16" fill="#9ca3af">$ aws sts get-caller-identity</text>
+  <text x="90" y="200" font-size="16" fill="#e5e7eb">{</text>
+  <text x="110" y="228" font-size="16" fill="#93c5fd">"UserId": <tspan fill="#fca5a5">"AROA...:AcessoTemporario"</tspan>,</text>
+  <text x="110" y="256" font-size="16" fill="#93c5fd">"Account": <tspan fill="#fca5a5">"123456789012"</tspan>,</text>
+  <text x="110" y="284" font-size="16" fill="#93c5fd">"Arn": <tspan fill="#86efac">"arn:aws:sts::123456789012:assumed-role/Role-Nome/AcessoTemporario"</tspan></text>
+  <text x="90" y="312" font-size="16" fill="#e5e7eb">}</text>
+
+  <rect x="600" y="120" width="440" height="220" rx="14" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+  <text x="630" y="158" font-size="20" font-weight="700" fill="#1f2937">O que conferir</text>
+  <circle cx="640" cy="190" r="6" fill="#16a34a"/><text x="660" y="195" font-size="15" fill="#374151">Arn contém <tspan font-weight="700">assumed-role/Role-...</tspan></text>
+  <circle cx="640" cy="222" r="6" fill="#16a34a"/><text x="660" y="227" font-size="15" fill="#374151">Session name aparece ao final (ex.: AcessoTemporario)</text>
+  <circle cx="640" cy="254" r="6" fill="#f59e0b"/><text x="660" y="259" font-size="15" fill="#374151">Antes de assumir a role, Arn pode ser user/...</text>
+  <circle cx="640" cy="286" r="6" fill="#dc2626"/><text x="660" y="291" font-size="15" fill="#374151">Ao publicar print, oculte Account/IDs sensíveis</text>
+  <text x="630" y="324" font-size="13" fill="#6b7280">Exemplo ilustrativo — não use credenciais reais.</text>
+</svg>

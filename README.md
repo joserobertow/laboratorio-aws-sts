@@ -33,6 +33,8 @@ Diagramas originais criados para este repositório (sem uso de material protegid
 
 ![Ciclo de credenciais temporárias](images/ciclo-credenciais-temporarias.svg)
 
+![Evidência aws sts get-caller-identity](images/evidencia-get-caller-identity.svg)
+
 <details>
 <summary>Versão textual (resumo)</summary>
 

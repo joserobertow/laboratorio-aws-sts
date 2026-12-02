@@ -1,0 +1,21 @@
+# AWS / credenciais - nunca versionar
+.aws/
+*.pem
+*.key
+.env
+.env.*
+credentials
+config
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
